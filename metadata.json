@@ -1,0 +1,6 @@
+{
+  "name": "WAYPOINT",
+  "description": "Group trip itinerary and shared expense planner for 2–8 travelers with exact minor-unit splitting and minimized settlements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
